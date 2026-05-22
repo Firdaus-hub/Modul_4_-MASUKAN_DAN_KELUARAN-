@@ -1,0 +1,7 @@
+a=input("Nama : ")
+b=input("Alamat : ")
+c=int (input("Usia: "))
+print ("*******************")
+print ("Assalamualaikum {},".format (a))
+print ("Anda bertempat tinggal di {}. Usia anda saat ini adalah {}".format(b,c))
+print ("Semoga sehat selalu!!!!")
